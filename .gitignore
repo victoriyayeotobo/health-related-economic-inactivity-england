@@ -1,0 +1,18 @@
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Temporary Microsoft Office files
+~$*
+
+# Visual Studio Code settings
+.vscode/
+
+# Power BI temporary files
+*.tmp
+
+# Raw datasets pending licensing verification
+03_data/raw/*.csv
+
+# Initial incorrect extraction
+*_initial.csv
